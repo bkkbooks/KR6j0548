@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6j0548/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 于闐三藏實叉難陀佛授記寺譯那謨皤哦嚩帝一阿彌哆婆耶二怛他羯哆耶三阿羅訶帝四三𦵧三勃陀耶五怛儞也他六唵七阿彌哩帝八阿彌哩覩皤吠九阿彌哩哆參皤吠十阿彌哩哆羯陛十一阿彌哩哆徙悌十二阿彌哩哆帝藝十三阿彌哩哆尾羯囕帝十四阿彌哩哆尾迦哆哦彌泥十五阿彌哩哆伽哦曩十六枳栗底迦隷十七阿彌哩哆訥努吠十八薩嚩隷十九薩婆怛他二十薩陀彌二十一薩婆枳隷捨羯叉炎迦隷薩嚩訶二十二
+  hash: sha256:0e80246ac181bf78d466ed1fd3158c210ab213564e4ab021605964ac040da737
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 甘露陀羅尼呪, id: KR6j0548_T_001-juan-start, juan_n: '001', jhead: 甘露陀羅尼呪}
+  - {type: 'cbeta:juan-end', offset: 175, content: 佛說甘露陀羅尼經, id: KR6j0548_T_001-juan-end, juan_n: '001', jhead: 佛說甘露陀羅尼經}
+metadata:
+  title: 甘露陀羅尼呪
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1317.xml
+    old_id: T21n1317
+hash: sha256:b6ba8922b8748df0a8b65111129d2c6080ac63cb4976069e4b38ddbd0d465b42

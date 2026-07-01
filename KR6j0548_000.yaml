@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0548/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 甘露陀羅尼呪
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1317.xml
+    old_id: T21n1317
+hash: sha256:bd5a0b8b796d053736ddf75c86aa221e00516d6f2f8ec42f2e0b5af6020341f8
