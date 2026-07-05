@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0548_000.yaml, hash: 'sha256:bd5a0b8b796d053736ddf75c86aa221e00516d6f2f8ec42f2e0b5af6020341f8'}
-  - {seq: 1, filename: KR6j0548_001.yaml, hash: 'sha256:37c2e47e4994a194281fa6612a0f1a9bc9fa0307c43dfa6e270577e64b815a9a'}
+  - {seq: 1, filename: KR6j0548_001.yaml, hash: 'sha256:b6ba8922b8748df0a8b65111129d2c6080ac63cb4976069e4b38ddbd0d465b42'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0548_001.markers.yaml, hash: 'sha256:f788535140c3334669f3972672f8402267c940beea1e03e8186ea799b9e4ceb6'}
+  - {seq: 0, role: markers, filename: assets/KR6j0548_000.markers.yaml, hash: 'sha256:507d152c10298fcf3150de6cdac627b0a3d3ff2b43a7a41d55206bf82777a151'}
+  - {seq: 1, role: markers, filename: assets/KR6j0548_001.markers.yaml, hash: 'sha256:74464f2881d7c5c7333961d87b9b406de2eb1ce5420ee6d684e2db41e58bc2ae'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +32,4 @@ table_of_contents:
   label: 甘露陀羅尼呪
   type: juan
   level: 1
-hash: sha256:3da495ecfd9143cb79691a4bd45df1d471187ad6b376b1525cfd901f5099508b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:946a6b5e9f64baeab424d6926ec6bf3526e8148566704fba73b9b8c2ce53b8ff
